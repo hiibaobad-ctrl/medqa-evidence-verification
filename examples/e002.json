@@ -1,0 +1,23 @@
+[
+  {
+    "id": "demo-3",
+    "premise": "The seal is intact and the barcode matches.",
+    "hypothesis": "The barcode matches.",
+    "gold": "entailment",
+    "category": "synthetic"
+  },
+  {
+    "id": "demo-4",
+    "premise": "The barcode matches but the seal is broken.",
+    "hypothesis": "The seal is intact.",
+    "gold": "contradiction",
+    "category": "synthetic"
+  },
+  {
+    "id": "demo-5",
+    "premise": "The barcode matches.",
+    "hypothesis": "The seal is intact.",
+    "gold": "neutral",
+    "category": "synthetic"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "demo-0",
+    "premise": "The container is sealed.",
+    "hypothesis": "The seal is intact.",
+    "gold": "entailment",
+    "category": "synthetic"
+  },
+  {
+    "id": "demo-1",
+    "premise": "The container is sealed.",
+    "hypothesis": "The container is unsealed.",
+    "gold": "contradiction",
+    "category": "synthetic"
+  },
+  {
+    "id": "demo-2",
+    "premise": "The container is sealed.",
+    "hypothesis": "The barcode matches.",
+    "gold": "neutral",
+    "category": "synthetic"
+  }
+]
